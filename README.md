@@ -13,6 +13,31 @@ An Android 9+ (API 28+) phone acting as a standard Bluetooth HID mouse for a Win
 
 Keep TouchPad open while controlling the laptop. The screen stays awake. Leaving the app disconnects and unregisters the HID mouse; reopen it and reconnect to resume. Pairing remains saved by Android. Only one host is controlled at a time.
 
+### Connection walkthrough
+
+These screenshots show the actual app UI with sample connection states and fictional laptop details. Android permission/discoverability dialogs and desktop Bluetooth settings vary by OS version; they are not pictured.
+
+**1. Allow Bluetooth access.** Tap **Allow Bluetooth**, accept **Nearby devices** on Android 12+, and turn on Bluetooth if prompted.
+
+<img src="docs/screenshots/01-bluetooth-permission.png" alt="TouchPad before permission is granted, showing the Allow Bluetooth button" width="900">
+
+**2. Make the phone discoverable.** Once the service says **Ready**, tap **Pair laptop** and approve discoverability. Within 120 seconds, open Bluetooth settings on your computer:
+
+- **Windows:** Settings → Bluetooth & devices → Add device → Bluetooth.
+- **macOS:** System Settings → Bluetooth.
+
+Select your **phone's Bluetooth name** on the computer and confirm matching pairing codes on both devices if requested.
+
+<img src="docs/screenshots/02-pair-laptop.png" alt="TouchPad ready to pair, showing Pair laptop and desktop Bluetooth instructions" width="900">
+
+**3. Connect to the paired computer.** If pairing does not connect automatically, tap **Paired devices**, scroll if necessary, and tap **Connect** beside your laptop. For later sessions, use this list without pairing again.
+
+<img src="docs/screenshots/03-paired-devices.png" alt="Expanded paired devices list with a fictional My laptop entry and its Connect button" width="900">
+
+**4. Use the touchpad.** When connected, the entire display becomes the touch surface. Move one finger to move the pointer, tap to click, or move two fingers to scroll. Use Android **Back** to disconnect.
+
+<img src="docs/screenshots/04-connected-touchpad.png" alt="Full-display landscape touchpad showing Connected to My laptop and gesture hints" width="900">
+
 ## Landscape touchpad
 
 The app uses landscape orientation (either landscape direction). Once connected, the **entire display** becomes the touchpad, with no control panels or reserved text areas. Status/navigation bars are hidden; a system edge swipe temporarily reveals them. The connection status and gesture hints are painted directly on the touch surface: tapping or swiping over the text works exactly like touching anywhere else.
