@@ -16,3 +16,4 @@ local.properties
 gradle/wrapper/gradle-wrapper.properties
 /.idea/
 /.kotlin/
+TouchPad.code-workspace

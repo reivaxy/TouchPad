@@ -1,0 +1,20 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build release APK",
+			"type": "shell",
+			"command": ".\\gradlew.bat",
+			"args": [
+				":app:assembleRelease",
+				"-Dorg.gradle.java.installations.paths=D:\\Program Files\\Android\\Android Studio\\jbr",
+				{ "value": "-Dorg.gradle.java.installations.auto-detect=false", "quoting": "strong" },
+				{ "value": "-Dorg.gradle.java.installations.auto-download=false", "quoting": "strong" },
+				"-Dorg.gradle.java.home=D:\\Program Files\\Android\\Android Studio\\jbr"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

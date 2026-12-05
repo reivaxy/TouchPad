@@ -22,8 +22,8 @@ android {
     buildTypes {
         release {
             optimization {
-                enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
+                // Work around the optimized release's Kotlin IllegalAccessError at startup.
+                enable = false
             }
         }
     }
@@ -33,6 +33,14 @@ android {
     }
     buildFeatures {
         compose = true
+    }
+}
+
+androidComponents {
+    onVariants(selector().withBuildType("release")) { variant ->
+        variant.outputs.forEach { output ->
+            output.outputFileName.set("TouchPad.apk")
+        }
     }
 }
 

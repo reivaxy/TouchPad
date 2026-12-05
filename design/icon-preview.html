@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TouchPad — icon                                                                             proposal</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #080e19; color: #e0ebfa; font: 16px/1.5 system-ui, sans-serif; }
+    main { max-width: 960px; margin: 0 auto; padding: 44px 32px; }
+    .eyebrow { color: #8bc1ff; font-size: 12px; letter-spacing: .18em; text-transform: uppercase; }
+    h1 { margin: 8px 0; font-size: 36px; letter-spacing: -.04em; }
+    p { color: #91aacb; max-width: 620px; }
+    .board { margin-top: 30px; display: flex; align-items: center; gap: 60px; padding: 36px; border: 1px solid #25354d; border-radius: 28px; background: #101a2a; flex-wrap: wrap; }
+    .hero { width: 288px; height: 288px; }
+    .variants { display: flex; gap: 30px; align-items: center; flex-wrap: wrap; }
+    figure { margin: 0; text-align: center; }
+    figcaption { color: #91aacb; font-size: 12px; margin-top: 14px; }
+    .variant { width: 88px; height: 88px; }
+    .small { width: 48px; height: 48px; }
+    .notes { display: flex; gap: 24px; margin-top: 24px; flex-wrap: wrap; }
+    .notes span { color: #b7c9e2; font-size: 13px; }
+    .swatch { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 7px; }
+    footer { margin-top: 28px; color: #718aaa; font-size: 13px; }
+  </style>
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <linearGradient id="base" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#1b304d"/><stop offset="1" stop-color="#0b1220"/>
+      </linearGradient>
+      <linearGradient id="pad" x1="0" y1="0" x2="0" y2="1">
+        <stop stop-color="#243e60"/><stop offset="1" stop-color="#152238"/>
+      </linearGradient>
+      <linearGradient id="pointer" x1="0" y1="0" x2="1" y2="1">
+        <stop stop-color="#d6f5ff"/><stop offset="1" stop-color="#8bc1ff"/>
+      </linearGradient>
+      <clipPath id="rounded"><rect width="108" height="108" rx="25"/></clipPath>
+      <clipPath id="circle"><circle cx="54" cy="54" r="54"/></clipPath>
+      <symbol id="art" viewBox="0 0 108 108">
+        <path fill="url(#base)" d="M0 0h108v108H0z"/>
+        <g transform="translate(54 54) scale(1.22) translate(-54 -54)">
+        <rect x="23" y="33" width="62" height="46" rx="11" fill="#050b14" opacity=".5"/>
+        <rect x="23" y="29" width="62" height="46" rx="11" fill="url(#pad)" stroke="#8bc1ff" stroke-width="2.8"/>
+        <path d="M27 63h54M54 64v8" stroke="#8bc1ff" stroke-opacity=".5" stroke-width="2"/>
+        <circle cx="42" cy="46" r="8" fill="none" stroke="#67ddb0" stroke-width="2.5"/>
+        <circle cx="42" cy="46" r="2.6" fill="#67ddb0"/>
+        <path d="M55 40L56 68L63 62L69 74L76 70L70 59L80 58Z" fill="#050b14" stroke="#050b14" stroke-width="4" stroke-linejoin="round"/>
+        <path d="M55 37L56 65L63 59L69 71L76 67L70 56L80 55Z" fill="url(#pointer)" stroke="#d6f5ff" stroke-width="1.2" stroke-linejoin="round"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+  <main>
+    <div class="eyebrow">Approved icon · application launcher</div>
+    <h1>TouchPad</h1>
+    <p>A landscape touch surface, a clear mouse pointer, and a mint touch ripple. Simple geometry, no lettering, and colors drawn from the app.</p>
+    <section class="board" aria-label="Icon proposal and launcher shape previews">
+      <figure>
+        <svg class="hero" viewBox="0 0 108 108" role="img" aria-label="Large TouchPad icon: cyan pointer over a blue touchpad with a mint touch ripple"><g clip-path="url(#rounded)"><use href="#art" width="108" height="108"/></g></svg>
+        <figcaption>Proposed visual</figcaption>
+      </figure>
+      <div class="variants">
+        <figure><svg class="variant" viewBox="0 0 108 108" role="img" aria-label="Round launcher preview"><g clip-path="url(#circle)"><use href="#art" width="108" height="108"/></g></svg><figcaption>Round mask</figcaption></figure>
+        <figure><svg class="variant" viewBox="0 0 108 108" role="img" aria-label="Rounded-square launcher preview"><g clip-path="url(#rounded)"><use href="#art" width="108" height="108"/></g></svg><figcaption>Rounded square</figcaption></figure>
+        <figure><svg class="small" viewBox="0 0 108 108" role="img" aria-label="48 pixel icon preview"><g clip-path="url(#rounded)"><use href="#art" width="108" height="108"/></g></svg><figcaption>48 px</figcaption></figure>
+      </div>
+    </section>
+    <div class="notes">
+      <span><i class="swatch" style="background:#152238"></i>Midnight blue · touch surface</span>
+      <span><i class="swatch" style="background:#8bc1ff"></i>Ice blue · pointer</span>
+      <span><i class="swatch" style="background:#67ddb0"></i>Mint · touch / connection</span>
+    </div>
+    <footer>Approved enlarged design. Android adaptive foreground/background vectors and a dedicated monochrome themed icon implement this artwork. Android chooses the launcher mask; vector resources cover every display density on Android 9+.</footer>
+  </main>
+</body>
+</html>
